@@ -228,6 +228,7 @@
   .course-card:hover { transform: translateY(-4px); border-color: rgba(255,255,255,0.12); }
   .course-card:hover::before { opacity: 1; }
 
+  .card-python::before { background: linear-gradient(90deg, #3776ab, #ffd43b); }
   .card-basic::before { background: linear-gradient(90deg, var(--green), var(--accent)); }
   .card-intermediate::before { background: linear-gradient(90deg, var(--yellow), var(--accent2)); }
   .card-advanced::before { background: linear-gradient(90deg, var(--accent3), var(--accent2)); }
@@ -243,6 +244,7 @@
     padding: 5px 14px; border-radius: 100px; margin-bottom: 20px;
   }
 
+  .level-python { background: rgba(55,118,171,0.1); color: #3776ab; border: 1px solid rgba(55,118,171,0.2); }
   .level-basic { background: rgba(0,255,157,0.1); color: var(--green); border: 1px solid rgba(0,255,157,0.2); }
   .level-intermediate { background: rgba(255,214,10,0.1); color: var(--yellow); border: 1px solid rgba(255,214,10,0.2); }
   .level-advanced { background: rgba(124,58,237,0.1); color: #a78bfa; border: 1px solid rgba(124,58,237,0.2); }
@@ -282,6 +284,7 @@
     width: 5px; height: 5px; border-radius: 50%;
     flex-shrink: 0; margin-top: 7px;
   }
+  .python-dot { background: #3776ab; }
   .basic-dot { background: var(--green); }
   .inter-dot { background: var(--yellow); }
   .adv-dot { background: #a78bfa; }
@@ -295,6 +298,7 @@
     font-family: 'Space Mono', monospace;
     font-size: 32px; font-weight: 700;
   }
+  .price-python { color: #3776ab; }
   .price-basic { color: var(--green); }
   .price-inter { color: var(--yellow); }
   .price-adv { color: #a78bfa; }
@@ -319,6 +323,12 @@
     font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
     transition: all .2s;
   }
+
+  .btn-python {
+    background: rgba(55,118,171,0.1); color: #3776ab;
+    border: 1px solid rgba(55,118,171,0.2);
+  }
+  .btn-python:hover { background: #3776ab; color: #fff; }
 
   .btn-basic {
     background: rgba(0,255,157,0.1); color: var(--green);
@@ -675,14 +685,14 @@
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-badge fade-up">Pune's Premier Robotics Training</div>
+  <div class="hero-badge fade-up">Pune's Premier Robotics & Programming Training</div>
   <h1 class="fade-up delay-1">
     <span class="line1">BUILD THE</span>
     <span class="line2">FUTURE OF</span>
-    <span class="line3">ROBOTICS & AUTOMATION</span>
+    <span class="line3">ROBOTICS, AI & AUTOMATION</span>
   </h1>
   <p class="hero-sub fade-up delay-2">
-    Industry-grade training in <strong>ROS, Arduino, PLC & AI</strong> for diploma and B.Tech students. Real projects. Real skills. Real results.
+    Industry-grade training in <strong>Python, ROS, Arduino, PLC & AI</strong> for diploma and B.Tech students. Real projects. Real skills. Real results.
   </p>
   <div class="hero-btns fade-up delay-3">
     <a href="#courses" class="btn-primary">Explore Courses</a>
@@ -690,7 +700,7 @@
   </div>
   <div class="hero-stats fade-up delay-4">
     <div class="stat">
-      <div class="stat-num">3</div>
+      <div class="stat-num">4</div>
       <div class="stat-label">Course Levels</div>
     </div>
     <div class="stat">
@@ -713,10 +723,46 @@
   <div class="courses-header">
     <div class="section-label">Our Programs</div>
     <h2 class="section-title">Choose Your Level</h2>
-    <p class="section-desc">Three structured pathways — from complete beginner to industry-level specialist. Each course builds on the last.</p>
+    <p class="section-desc">Four structured pathways — from complete beginner to industry-level specialist. Each course builds on the last.</p>
   </div>
 
   <div class="courses-grid">
+
+    <!-- PYTHON BASICS TO INTERMEDIATE -->
+    <div class="course-card card-python" style="position:relative;">
+      <div class="popular-tag">New Course!</div>
+      <div class="card-top">
+        <div class="card-level level-python">Python Basics to Intermediate</div>
+        <div class="card-title">Python for Everyone — Zero to Intermediate</div>
+        <div class="card-subtitle">Master Python programming from scratch. Perfect for beginners. Learn variables, loops, functions, OOP, and real-world projects.</div>
+      </div>
+      <div class="card-meta">
+        <div class="meta-item"><span class="meta-icon">📅</span> 2 Months (8 Weeks)</div>
+        <div class="meta-item"><span class="meta-icon">🔧</span> 8 Real Projects</div>
+        <div class="meta-item"><span class="meta-icon">🎓</span> Certificate Included</div>
+        <div class="meta-item"><span class="meta-icon">💻</span> Online / Offline</div>
+      </div>
+      <div class="card-body">
+        <ul class="card-features">
+          <li><span class="feature-dot python-dot"></span>Python Basics — variables, data types, operators</li>
+          <li><span class="feature-dot python-dot"></span>Control Flow — if-else, loops (for, while), break/continue</li>
+          <li><span class="feature-dot python-dot"></span>Functions — def, arguments, return, scope, lambda</li>
+          <li><span class="feature-dot python-dot"></span>Data Structures — lists, tuples, dictionaries, sets</li>
+          <li><span class="feature-dot python-dot"></span>File Handling — read, write, append operations</li>
+          <li><span class="feature-dot python-dot"></span>Object-Oriented Programming (OOP) — classes, inheritance, polymorphism</li>
+          <li><span class="feature-dot python-dot"></span>Exception Handling — try-except, error management</li>
+          <li><span class="feature-dot python-dot"></span>Modules & Libraries — NumPy, Pandas intro, Built-in modules</li>
+          <li><span class="feature-dot python-dot"></span>Capstone: Complete Multi-Feature Application</li>
+        </ul>
+        <div class="card-price">
+          <div class="price-main price-python">₹4,000</div>
+          <div class="price-old">₹6,000</div>
+          <div class="price-badge">Special Launch</div>
+        </div>
+        <div class="price-note">Standard: ₹6,000 · Group (3+): ₹5,000/person</div>
+        <a href="#enroll" class="card-btn btn-python">Enroll in Python Course →</a>
+      </div>
+    </div>
 
     <!-- BASIC -->
     <div class="course-card card-basic">
@@ -827,164 +873,168 @@
   </div>
 </section>
 
-<!-- SYLLABUS (BASIC) -->
+<!-- SYLLABUS (PYTHON) -->
 <section id="syllabus">
   <div class="syllabus-header">
-    <div class="section-label">Basic Course Breakdown</div>
-    <h2 class="section-title">8-Week Detailed Syllabus</h2>
-    <p class="section-desc">Every week builds on the last — from zero to a fully autonomous patrolling robot in 8 weeks.</p>
+    <div class="section-label">Python Course Breakdown</div>
+    <h2 class="section-title">8-Week Python Learning Path</h2>
+    <p class="section-desc">Complete Python journey — from zero experience to intermediate developer in 8 weeks. Hands-on coding from Day 1.</p>
   </div>
 
   <div class="timeline">
 
-    <div class="month-title">Month 1 — Foundations (Weeks 1–4)</div>
+    <div class="month-title">Module 1 — Python Basics (Weeks 1–4)</div>
 
     <div class="week-card">
       <div class="week-header">
         <div class="week-num">WEEK 01</div>
-        <div class="week-title-text">Electronics Basics + Arduino Introduction</div>
+        <div class="week-title-text">Python Environment Setup & Variables</div>
       </div>
       <div class="week-topics">
-        <span class="topic-tag">Resistors & Capacitors</span>
-        <span class="topic-tag">Arduino IDE</span>
-        <span class="topic-tag">C++ Basics</span>
-        <span class="topic-tag">Digital/Analog I/O</span>
-        <span class="topic-tag">PWM</span>
+        <span class="topic-tag">Python Installation</span>
+        <span class="topic-tag">IDE Setup (PyCharm/VSCode)</span>
+        <span class="topic-tag">Variables & Data Types</span>
+        <span class="topic-tag">Print & Input Functions</span>
+        <span class="topic-tag">Basic Operators</span>
       </div>
       <div class="week-projects">
         <div class="projects-label">Projects</div>
-        <div class="project-item">🔴 Project 1: LED Blinking & Multi-LED Control</div>
-        <div class="project-item">🌡️ Project 2: Temperature Sensor with LCD Display</div>
+        <div class="project-item">🐍 Project 1: Simple Calculator (addition, subtraction, multiplication)</div>
+        <div class="project-item">📊 Project 2: Temperature Converter (Celsius ↔ Fahrenheit)</div>
       </div>
     </div>
 
     <div class="week-card">
       <div class="week-header">
         <div class="week-num">WEEK 02</div>
-        <div class="week-title-text">Advanced Arduino Coding + Sensors & Motors</div>
+        <div class="week-title-text">Control Flow — If-Else & Loops</div>
       </div>
       <div class="week-topics">
-        <span class="topic-tag">Servo Motors</span>
-        <span class="topic-tag">DC Motors & H-bridge</span>
-        <span class="topic-tag">Ultrasonic Sensor</span>
-        <span class="topic-tag">IR & PIR Sensors</span>
-        <span class="topic-tag">Serial Comm</span>
+        <span class="topic-tag">Conditional Statements</span>
+        <span class="topic-tag">If-Elif-Else</span>
+        <span class="topic-tag">For Loops</span>
+        <span class="topic-tag">While Loops</span>
+        <span class="topic-tag">Break & Continue</span>
       </div>
       <div class="week-projects">
         <div class="projects-label">Projects</div>
-        <div class="project-item">📏 Project 3: Ultrasonic Distance Meter with Buzzer Alert</div>
-        <div class="project-item">🤖 Project 4: Obstacle-Avoiding Robot Chassis</div>
+        <div class="project-item">🎮 Project 3: Number Guessing Game with Loops</div>
+        <div class="project-item">⭐ Project 4: Pattern Printing (stars, pyramids, diamonds)</div>
       </div>
     </div>
 
     <div class="week-card">
       <div class="week-header">
         <div class="week-num">WEEK 03</div>
-        <div class="week-title-text">IoT Basics + Connectivity (ESP32 & MQTT)</div>
+        <div class="week-title-text">Functions & Scope</div>
       </div>
       <div class="week-topics">
-        <span class="topic-tag">ESP8266 / ESP32</span>
-        <span class="topic-tag">WiFi & Bluetooth</span>
-        <span class="topic-tag">MQTT Protocol</span>
-        <span class="topic-tag">Blynk IoT</span>
-        <span class="topic-tag">Cloud Dashboard</span>
+        <span class="topic-tag">Function Definition (def)</span>
+        <span class="topic-tag">Parameters & Return Values</span>
+        <span class="topic-tag">Default Arguments</span>
+        <span class="topic-tag">Variable Scope</span>
+        <span class="topic-tag">Lambda Functions</span>
       </div>
       <div class="week-projects">
         <div class="projects-label">Projects</div>
-        <div class="project-item">🏠 Project 5: WiFi-Controlled Home Automation System</div>
-        <div class="project-item">🌤️ Project 6: IoT Weather Station with Cloud Dashboard</div>
+        <div class="project-item">🧮 Project 5: Scientific Calculator with Multiple Functions</div>
+        <div class="project-item">🔢 Project 6: Prime Number Checker & Factorial Calculator</div>
       </div>
     </div>
 
     <div class="week-card">
       <div class="week-header">
         <div class="week-num">WEEK 04</div>
-        <div class="week-title-text">Robot Mathematics — Kinematics & Coordinate Transforms</div>
+        <div class="week-title-text">Data Structures — Lists, Tuples, Dictionaries</div>
       </div>
       <div class="week-topics">
-        <span class="topic-tag">Coordinate Systems</span>
-        <span class="topic-tag">Forward Kinematics</span>
-        <span class="topic-tag">Inverse Kinematics</span>
-        <span class="topic-tag">Trigonometry for Robotics</span>
-        <span class="topic-tag">Transforms</span>
+        <span class="topic-tag">List Operations</span>
+        <span class="topic-tag">List Slicing & Methods</span>
+        <span class="topic-tag">Tuples & Sets</span>
+        <span class="topic-tag">Dictionaries</span>
+        <span class="topic-tag">Nested Structures</span>
       </div>
       <div class="week-projects">
         <div class="projects-label">Projects</div>
-        <div class="project-item">🦾 Project 7: 2-DOF Robotic Arm — Manual + Calculated Control</div>
+        <div class="project-item">📚 Project 7: Student Grade Management System (lists & dictionaries)</div>
+        <div class="project-item">🎯 Project 8: Contact Book Application with Data Storage</div>
       </div>
     </div>
 
-    <div class="month-title" style="margin-top: 40px;">Month 2 — ROS & Advanced Topics (Weeks 5–8)</div>
+    <div class="month-title" style="margin-top: 40px;">Module 2 — Intermediate Python (Weeks 5–8)</div>
 
     <div class="week-card">
       <div class="week-header">
         <div class="week-num">WEEK 05</div>
-        <div class="week-title-text">ROS Basics + Industrial Software Setup</div>
+        <div class="week-title-text">File Handling & Exception Handling</div>
       </div>
       <div class="week-topics">
-        <span class="topic-tag">Ubuntu / Linux</span>
-        <span class="topic-tag">ROS Noetic / ROS2</span>
-        <span class="topic-tag">Nodes & Topics</span>
-        <span class="topic-tag">RViz</span>
-        <span class="topic-tag">Gazebo</span>
-        <span class="topic-tag">URDF</span>
+        <span class="topic-tag">File Read/Write/Append</span>
+        <span class="topic-tag">Working with CSV Files</span>
+        <span class="topic-tag">Try-Except Blocks</span>
+        <span class="topic-tag">Custom Error Handling</span>
+        <span class="topic-tag">With Statement</span>
       </div>
       <div class="week-projects">
         <div class="projects-label">Projects</div>
-        <div class="project-item">🤖 Project 8: URDF Robot Model — Simple Mobile Robot in Gazebo</div>
+        <div class="project-item">📄 Project 9: Text File Editor with Read/Write Functionality</div>
+        <div class="project-item">🗂️ Project 10: CSV Data Processor (read, filter, display data)</div>
       </div>
     </div>
 
     <div class="week-card">
       <div class="week-header">
         <div class="week-num">WEEK 06</div>
-        <div class="week-title-text">SLAM + Autonomous Navigation Basics</div>
+        <div class="week-title-text">Object-Oriented Programming (OOP)</div>
       </div>
       <div class="week-topics">
-        <span class="topic-tag">GMapping SLAM</span>
-        <span class="topic-tag">AMCL Localization</span>
-        <span class="topic-tag">move_base</span>
-        <span class="topic-tag">Navigation Stack</span>
-        <span class="topic-tag">Costmaps</span>
+        <span class="topic-tag">Classes & Objects</span>
+        <span class="topic-tag">Constructors (__init__)</span>
+        <span class="topic-tag">Instance & Class Variables</span>
+        <span class="topic-tag">Inheritance</span>
+        <span class="topic-tag">Polymorphism</span>
       </div>
       <div class="week-projects">
         <div class="projects-label">Projects</div>
-        <div class="project-item">🗺️ Project 9: SLAM Mapping + Point-to-Point Autonomous Navigation in Gazebo</div>
+        <div class="project-item">🏦 Project 11: Bank Account System (classes, inheritance, operations)</div>
+        <div class="project-item">🚗 Project 12: Vehicle Management System (inheritance hierarchy)</div>
       </div>
     </div>
 
     <div class="week-card">
       <div class="week-header">
         <div class="week-num">WEEK 07</div>
-        <div class="week-title-text">Advanced ROS + Waypoint Patrolling Behaviour</div>
+        <div class="week-title-text">Built-in Libraries & NumPy/Pandas Intro</div>
       </div>
       <div class="week-topics">
-        <span class="topic-tag">ROS Costmap Config</span>
-        <span class="topic-tag">Waypoint Navigation</span>
-        <span class="topic-tag">Patrolling Logic</span>
-        <span class="topic-tag">Obstacle Avoidance</span>
+        <span class="topic-tag">String Methods</span>
+        <span class="topic-tag">Collections Module</span>
+        <span class="topic-tag">NumPy Arrays Basics</span>
+        <span class="topic-tag">Pandas DataFrames Intro</span>
+        <span class="topic-tag">Data Manipulation</span>
       </div>
       <div class="week-projects">
         <div class="projects-label">Projects</div>
-        <div class="project-item">🔁 Project 10: Autonomous Patrolling Robot with Dynamic Obstacle Avoidance</div>
+        <div class="project-item">📊 Project 13: Data Analysis with Pandas (read CSV, statistics)</div>
+        <div class="project-item">🔬 Project 14: NumPy Array Computations (mathematical operations)</div>
       </div>
     </div>
 
-    <div class="week-card" style="border-color: rgba(0,212,255,0.2);">
+    <div class="week-card" style="border-color: rgba(55,118,171,0.2);">
       <div class="week-header">
         <div class="week-num">WEEK 08</div>
-        <div class="week-title-text">AI/ML Integration + Capstone Industry Project</div>
+        <div class="week-title-text">Capstone Project & Advanced Concepts</div>
       </div>
       <div class="week-topics">
-        <span class="topic-tag">OpenCV Vision</span>
-        <span class="topic-tag">TensorFlow Lite</span>
-        <span class="topic-tag">Object Detection</span>
-        <span class="topic-tag">ROS + Arduino Bridge</span>
-        <span class="topic-tag">Full System Integration</span>
+        <span class="topic-tag">Project Planning</span>
+        <span class="topic-tag">Code Organization</span>
+        <span class="topic-tag">Debugging Techniques</span>
+        <span class="topic-tag">Best Practices</span>
+        <span class="topic-tag">Portfolio Building</span>
       </div>
       <div class="week-projects">
         <div class="projects-label">🏆 Capstone Project</div>
-        <div class="project-item">🛡️ Smart Surveillance & Patrolling Robot — ROS + Arduino + AI Detection = Full Industry-Ready Demo</div>
+        <div class="project-item">💼 Complete Python Application — Student Management System with file handling, OOP, data validation, and user interface</div>
       </div>
     </div>
 
@@ -998,148 +1048,151 @@
   <p class="section-desc">A comprehensive skill set that makes graduates job-ready from day one.</p>
 
   <div class="skills-grid">
+
     <div class="skill-card">
-      <div class="skill-icon">💻</div>
-      <div class="skill-cat">Programming</div>
+      <div class="skill-icon">🐍</div>
+      <div class="skill-cat">Python Programming</div>
       <ul class="skill-list">
-        <li>Arduino C++ (embedded coding)</li>
-        <li>Python (ROS scripting)</li>
-        <li>Basic C/C++ for robotics</li>
+        <li>Variables & Data Types</li>
+        <li>Control Flow & Loops</li>
+        <li>Functions & Scope</li>
+        <li>OOP Concepts</li>
+        <li>File Handling</li>
       </ul>
     </div>
+
     <div class="skill-card">
       <div class="skill-icon">🤖</div>
-      <div class="skill-cat">ROS Skills</div>
+      <div class="skill-cat">Robotics Fundamentals</div>
       <ul class="skill-list">
-        <li>URDF robot modeling</li>
-        <li>SLAM mapping algorithms</li>
-        <li>Navigation stack & patrolling</li>
-        <li>RViz & Gazebo simulation</li>
+        <li>Electronics Basics</li>
+        <li>Arduino Programming</li>
+        <li>ROS Architecture</li>
+        <li>SLAM & Navigation</li>
+        <li>Hardware Integration</li>
       </ul>
     </div>
+
     <div class="skill-card">
-      <div class="skill-icon">⚡</div>
-      <div class="skill-cat">Electronics</div>
+      <div class="skill-icon">⚙️</div>
+      <div class="skill-cat">Industrial Tools</div>
       <ul class="skill-list">
-        <li>Sensors & actuators</li>
-        <li>Motor drivers (H-bridge)</li>
-        <li>PCB basics & wiring</li>
-        <li>Signal conditioning</li>
+        <li>ROS 1 & ROS 2</li>
+        <li>Gazebo Simulation</li>
+        <li>URDF Modeling</li>
+        <li>RViz Visualization</li>
+        <li>Linux/Ubuntu</li>
       </ul>
     </div>
-    <div class="skill-card">
-      <div class="skill-icon">🌐</div>
-      <div class="skill-cat">IoT</div>
-      <ul class="skill-list">
-        <li>ESP32 programming</li>
-        <li>MQTT & Blynk platforms</li>
-        <li>Cloud connectivity & dashboards</li>
-      </ul>
-    </div>
+
     <div class="skill-card">
       <div class="skill-icon">🧠</div>
-      <div class="skill-cat">AI / ML</div>
+      <div class="skill-cat">AI & Computer Vision</div>
       <ul class="skill-list">
-        <li>OpenCV computer vision</li>
-        <li>TensorFlow Lite basics</li>
-        <li>Object detection fundamentals</li>
+        <li>OpenCV Basics</li>
+        <li>Object Detection</li>
+        <li>TensorFlow Lite</li>
+        <li>ML Fundamentals</li>
+        <li>Data Science</li>
       </ul>
     </div>
-    <div class="skill-card">
-      <div class="skill-icon">📐</div>
-      <div class="skill-cat">Robot Math</div>
-      <ul class="skill-list">
-        <li>Coordinate transforms (tf/tf2)</li>
-        <li>Forward & inverse kinematics</li>
-        <li>Trigonometry for robotics</li>
-      </ul>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon">🏭</div>
-      <div class="skill-cat">Industrial Software</div>
-      <ul class="skill-list">
-        <li>ROS / ROS2 full stack</li>
-        <li>Gazebo simulation environment</li>
-        <li>Arduino IDE & toolchain</li>
-        <li>Fusion 360 / Onshape (CAD optional)</li>
-      </ul>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon">🐧</div>
-      <div class="skill-cat">Systems</div>
-      <ul class="skill-list">
-        <li>Ubuntu / Linux command line</li>
-        <li>ROS workspace management</li>
-        <li>Git version control basics</li>
-      </ul>
-    </div>
+
   </div>
 </section>
 
 <!-- PRICING -->
 <section id="pricing">
-  <div class="section-label">Investment</div>
-  <h2 class="section-title">Transparent Pricing</h2>
-  <p class="section-desc">Affordable for Pune-area diploma and B.Tech students. Multiple tiers to suit every situation.</p>
+  <div class="section-label">Flexible Pricing</div>
+  <h2 class="section-title">Choose Your Plan</h2>
 
   <div class="pricing-grid">
-    <div class="price-card featured">
-      <div class="price-tier">Early Bird</div>
+
+    <div class="price-card">
+      <div class="price-tier">Python Course</div>
+      <div class="price-amount">₹4,000</div>
+      <div class="price-person">per student</div>
+      <div class="price-divider"></div>
+      <div class="price-includes">
+        8-week course<br>
+        8 real projects<br>
+        Certificate<br>
+        Online access<br>
+        Lifetime resources
+      </div>
+    </div>
+
+    <div class="price-card">
+      <div class="price-tier">Basic ROS Course</div>
       <div class="price-amount">₹9,999</div>
-      <div class="price-person">Book 2 weeks before batch</div>
+      <div class="price-person">per student</div>
       <div class="price-divider"></div>
-      <div class="price-includes">20% discount · Full course access · Certificate · LMS access</div>
+      <div class="price-includes">
+        8-week course<br>
+        10 hands-on projects<br>
+        Certificate<br>
+        Online + Offline<br>
+        Lifetime access
+      </div>
     </div>
+
+    <div class="price-card featured">
+      <div class="price-tier">Intermediate ROS Course</div>
+      <div class="price-amount">₹16,999</div>
+      <div class="price-person">per student</div>
+      <div class="price-divider"></div>
+      <div class="price-includes">
+        8-week course<br>
+        8 industry projects<br>
+        Hardware integration<br>
+        1-on-1 mentoring<br>
+        Job support
+      </div>
+    </div>
+
     <div class="price-card">
-      <div class="price-tier">Standard</div>
-      <div class="price-amount">₹12,999</div>
-      <div class="price-person">Regular pricing</div>
+      <div class="price-tier">Advanced ROS Course</div>
+      <div class="price-amount">₹27,999</div>
+      <div class="price-person">per student</div>
       <div class="price-divider"></div>
-      <div class="price-includes">Full course access · Certificate · LMS lifetime access</div>
+      <div class="price-includes">
+        8-week course<br>
+        Industry projects<br>
+        Portfolio building<br>
+        Career guidance<br>
+        Job placement assistance
+      </div>
     </div>
-    <div class="price-card">
-      <div class="price-tier">Group (3+ Students)</div>
-      <div class="price-amount">₹10,999</div>
-      <div class="price-person">per person</div>
-      <div class="price-divider"></div>
-      <div class="price-includes">Same college / institute · Group certificate · Priority support</div>
-    </div>
-    <div class="price-card">
-      <div class="price-tier">With Hardware Kit</div>
-      <div class="price-amount">₹15,999</div>
-      <div class="price-person">course + kit</div>
-      <div class="price-divider"></div>
-      <div class="price-includes">Arduino Uno + ESP32 + full sensor & motor kit included</div>
-    </div>
+
   </div>
 
   <div class="emi-note">
     <div class="emi-icon">💳</div>
-    <div><strong style="color:var(--green)">EMI Available:</strong> Pay ₹4,000/month over 3 months. Contact us to activate easy EMI at enrollment.</div>
+    <div>EMI available! Pay in 3 equal installments. <strong>No hidden charges.</strong> Hassle-free registration.</div>
   </div>
 
-  <div style="margin-top: 56px;">
-    <div class="section-label">Optional Add-ons</div>
+  <div style="margin-top: 64px;">
+    <div class="section-label">Available Add-ons</div>
+    <h3 class="section-title" style="margin-top: 16px; margin-bottom: 32px;">Enhance Your Learning</h3>
     <div class="addons-grid">
       <div class="addon-card">
-        <div class="addon-icon">📦</div>
+        <div class="addon-icon">🛠️</div>
         <div class="addon-title">Hardware Kit</div>
-        Arduino Uno, ESP32, ultrasonic/IR/PIR sensors, motor driver, servo motors — ₹3,000–₹5,000 extra
+        <div>Arduino + sensors bundle included with robotics courses</div>
+      </div>
+      <div class="addon-card">
+        <div class="addon-icon">👨‍💼</div>
+        <div class="addon-title">1-on-1 Mentoring</div>
+        <div>Personal guidance from industry experts (+₹2,000)</div>
       </div>
       <div class="addon-card">
         <div class="addon-icon">🎓</div>
-        <div class="addon-title">Placement Assistance</div>
-        CV review, interview prep, internship referrals with Pune-based robotics companies
+        <div class="addon-title">Internship Program</div>
+        <div>Real-world project experience (+₹3,000)</div>
       </div>
       <div class="addon-card">
-        <div class="addon-icon">♾️</div>
-        <div class="addon-title">Lifetime LMS Access</div>
-        All course recordings, notes, and project files available forever for revision
-      </div>
-      <div class="addon-card">
-        <div class="addon-icon">📞</div>
-        <div class="addon-title">1-on-1 Doubt Sessions</div>
-        Personal mentoring sessions with the instructor, booked via calendar
+        <div class="addon-icon">📜</div>
+        <div class="addon-title">Portfolio Building</div>
+        <div>GitHub portfolio + project documentation (+₹1,500)</div>
       </div>
     </div>
   </div>
@@ -1147,57 +1200,55 @@
 
 <!-- NEXT STEPS -->
 <section id="nextsteps">
-  <div class="section-label">Getting Started</div>
-  <h2 class="section-title">Your Path to Enrollment</h2>
-  <p class="section-desc">Four simple steps to join the next batch and start building robots.</p>
+  <div class="section-label">Your Journey Starts Here</div>
+  <h2 class="section-title">4 Simple Steps to Success</h2>
 
   <div class="steps-grid">
     <div class="step-card">
       <div class="step-num">01</div>
-      <div class="step-icon">📋</div>
-      <div class="step-title">Fill the Registration Form</div>
-      <div class="step-desc">Share your details: name, college, tech background (Python/C++/CAD), and preferred batch timing via Google Form.</div>
+      <div class="step-icon">📝</div>
+      <div class="step-title">Register</div>
+      <div class="step-desc">Fill out the quick enrollment form and choose your course level.</div>
     </div>
+
     <div class="step-card">
-      <div class="step-icon">🎯</div>
       <div class="step-num">02</div>
-      <div class="step-title">Free 1-Hour Demo Class</div>
-      <div class="step-desc">Attend a free Arduino basics demo session. Get a feel for the teaching style before committing. No strings attached.</div>
+      <div class="step-icon">📚</div>
+      <div class="step-title">Learn</div>
+      <div class="step-desc">Access structured lessons, projects, and live sessions with instructors.</div>
     </div>
+
     <div class="step-card">
-      <div class="step-icon">💰</div>
       <div class="step-num">03</div>
-      <div class="step-title">Choose Your Plan & Pay</div>
-      <div class="step-desc">Select your pricing tier (early bird, group, with kit). Pay online or via UPI. EMI option available — ₹4,000 × 3 months.</div>
+      <div class="step-icon">🛠️</div>
+      <div class="step-title">Build</div>
+      <div class="step-desc">Work on real-world projects and capstones with hands-on experience.</div>
     </div>
+
     <div class="step-card">
-      <div class="step-icon">🚀</div>
       <div class="step-num">04</div>
-      <div class="step-title">Start Building Robots</div>
-      <div class="step-desc">Get your LMS access, join the student WhatsApp group, and start Week 1. Hardware kit delivered before batch starts.</div>
+      <div class="step-icon">🚀</div>
+      <div class="step-title">Launch</div>
+      <div class="step-desc">Graduate with certificate, portfolio, and job-ready skills.</div>
     </div>
   </div>
 </section>
 
 <!-- CTA -->
-<section class="cta-section" id="enroll">
-  <h2>Ready to Build Your<br><span style="color:var(--accent)">First Robot?</span></h2>
-  <p>Join the next batch. Limited seats. Pune's most hands-on robotics training for students.</p>
+<section class="cta-section">
+  <h2>Ready to Master Programming & Robotics?</h2>
+  <p>Join 100+ students learning industry-grade skills. Limited seats available for next batch!</p>
   <div class="cta-btns">
-    <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20want%20to%20enroll%20in%20Mechtech%20Juniors%20ROS%20course" class="btn-primary" target="_blank">Register on WhatsApp</a>
-    <a href="mailto:mechtechjuniors@gmail.com" class="btn-outline">Email Us</a>
+    <a href="#enroll" class="btn-primary">Enroll Now</a>
+    <a href="#courses" class="btn-outline">View Courses</a>
   </div>
 </section>
 
 <!-- FOOTER -->
 <footer>
   <div class="footer-logo">MECHTECH<span>JUNIORS</span></div>
-  <div style="color:var(--muted); font-size:13px; text-align:center;">
-    Pune, Maharashtra, India · Robotics & Automation Training for Students
-  </div>
   <div class="footer-info">
-    📧 <a href="mailto:mechtechjuniors@gmail.com">mechtechjuniors@gmail.com</a><br>
-    📍 Pimpri-Chinchwad, Pune
+    © 2026 Mechtech Juniors. All rights reserved. | <a href="#">Contact</a> | <a href="#">About</a>
   </div>
 </footer>
 
